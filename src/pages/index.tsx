@@ -7,10 +7,7 @@ export default function Home(): JSX.Element {
   const { siteConfig } = useDocusaurusContext();
 
   return (
-    <Layout
-      title={`${siteConfig.title}`}
-      description="Documentation for Dhenara AI (active) and Dhenara Agent DSL (deprecated)"
-    >
+    <Layout description={siteConfig.tagline}>
       <HomepageContent />
     </Layout>
   );

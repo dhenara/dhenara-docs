@@ -140,12 +140,17 @@
 
 /* GitHub icon styling */
 .navbar__items--right .navbar__item.navbar__link {
-  display: flex;
   align-items: center;
   justify-content: center;
   padding: 0.45rem 0.8rem;
   border-radius: 8px;
   font-weight: 500;
+}
+
+@media (min-width: 997px) {
+  .navbar__items--right .navbar__item.navbar__link {
+    display: flex;
+  }
 }
 
 .navbar__items--right .navbar__item.navbar__link.header-github-link {

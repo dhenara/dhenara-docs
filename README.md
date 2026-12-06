@@ -1,5 +1,5 @@
-# Dhenara AI Documentation
+# Dhenara documentation archive
 
-This repository contains the documentation for the Dhenara AI & Dhenara Agent frameworks.
+> **Deprecated.** For the latest framework and tools, visit the [Dhenara platform](https://dhenara.com/).
 
-Visit [Dhenara Docs](https://docs.dhenara.com/) to view the documentation.
+This repository preserves the documentation for [Dhenara AI](docs/dhenara-ai/) and [Dhenara Agent DSL](docs/dhenara-agent/).

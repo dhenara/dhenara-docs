@@ -3,8 +3,9 @@ import type { Config } from '@docusaurus/types';
 import type * as Preset from '@docusaurus/preset-classic';
 
 const config: Config = {
-  title: 'Dhenara Documentation',
-  tagline: 'Build AI applications with Dhenara AI (Agent DSL docs archived)',
+  title: 'Dhenara Documentation Archive',
+  tagline: 'Archived documentation for the deprecated Dhenara AI and Dhenara Agent DSL packages.',
+  noIndex: true,
   favicon: 'img/favicon.ico',
 
   // Set the production url of your site here
@@ -40,13 +41,7 @@ const config: Config = {
         theme: {
           customCss: './src/css/custom.css',
         },
-        sitemap: {
-          changefreq: 'weekly',
-          priority: 0.5,
-          // Keep deprecated docs accessible, but don't promote them via the sitemap.
-          ignorePatterns: ['/tags/**', '/private/**', '/dhenara-agent/**'],
-          filename: 'sitemap.xml',
-        },
+        sitemap: false,
       } satisfies Preset.Options,
     ],
   ],
@@ -72,7 +67,7 @@ const config: Config = {
           type: 'docSidebar',
           sidebarId: 'dhenaraAgentSidebar',
           position: 'left',
-          label: 'Agent DSL (Deprecated)',
+          label: 'Agent DSL',
         },
         //{
         //  type: 'dropdown',
@@ -101,14 +96,14 @@ const config: Config = {
         },
       ],
     },
-    //announcementBar: {
-    //  id: 'github_star',
-    //  content:
-    //    '⭐ If you find Dhenara helpful, <b> please <a target="_blank" rel="noopener noreferrer" href="https://github.com/dhenara/dhenara">give us a star on GitHub</a>!</b>',
-    //  backgroundColor: '#fafbfc',
-    //  textColor: '#091E42',
-    //  isCloseable: true, // Set to false if you want it to be persistent
-    //},
+    announcementBar: {
+      id: 'package-archive',
+      content:
+        'Dhenara AI and Agent DSL are deprecated. For the latest framework and tools, visit the <a href="https://dhenara.com/">Dhenara platform</a>.',
+      backgroundColor: 'var(--ifm-color-emphasis-100)',
+      textColor: 'var(--ifm-color-emphasis-800)',
+      isCloseable: false,
+    },
 
     docs: {
       sidebar: {
@@ -125,14 +120,14 @@ const config: Config = {
       style: 'dark',
       links: [
         {
-          title: 'Docs',
+          title: 'Documentation archive',
           items: [
             {
               label: 'Dhenara AI',
               to: '/dhenara-ai/introduction',
             },
             {
-              label: 'Agent DSL (Deprecated)',
+              label: 'Agent DSL',
               to: '/dhenara-agent/introduction',
             },
             //{
@@ -146,21 +141,12 @@ const config: Config = {
           ],
         },
         {
-          title: 'Community',
+          title: 'Dhenara',
           items: [
             {
-              label: 'GitHub Discussions',
-              href: 'https://github.com/dhenara/dhenara/discussions',
+              label: 'Dhenara platform',
+              href: 'https://dhenara.com/',
             },
-            {
-              label: 'Issues',
-              href: 'https://github.com/dhenara/dhenara/issues',
-            },
-          ],
-        },
-        {
-          title: 'More',
-          items: [
             {
               label: 'GitHub',
               href: 'https://github.com/dhenara',

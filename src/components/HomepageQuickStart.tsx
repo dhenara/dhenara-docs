@@ -8,31 +8,22 @@ export default function HomepageQuickStart(): JSX.Element {
       <div className="container">
         <div className="row">
           <div className="col col--6 quickstart-content">
-            <h2>Get Started Quickly</h2>
-            <p>
-              Dhenara makes it easy to build AI-powered applications. Start with Dhenara AI for provider-agnostic model
-              interactions — then jump into the advanced recipes.
-            </p>
+            <h2>Installation guides</h2>
             <div className="quickstart-links">
               <Link className="quickstart-card" to="/dhenara-ai/getting-started/installation">
                 <div className="quickstart-card-content">
                   <h3>Dhenara AI Installation</h3>
-                  <p>Recommended: set up the core AI package for model interactions.</p>
+                  <p>Set up the Python client and provider credentials.</p>
                 </div>
                 <div className="quickstart-arrow">→</div>
               </Link>
-              <Link className="quickstart-card" to="/dhenara-ai/guides/advanced-recipes">
+              <Link className="quickstart-card" to="/dhenara-agent/getting-started/installation">
                 <div className="quickstart-card-content">
-                  <h3>Advanced Recipes</h3>
-                  <p>Streaming + structured output + tools + artifacts — the “good stuff”.</p>
+                  <h3>Agent DSL Installation</h3>
+                  <p>Set up the agent framework and command-line tools.</p>
                 </div>
                 <div className="quickstart-arrow">→</div>
               </Link>
-            </div>
-
-            <div style={{ marginTop: '0.75rem', opacity: 0.8 }}>
-              <Link to="/dhenara-agent/getting-started/installation">Agent DSL (Deprecated)</Link>
-              {' — legacy docs for existing users.'}
             </div>
           </div>
           <div className="col col--6 quickstart-code">
@@ -42,12 +33,12 @@ export default function HomepageQuickStart(): JSX.Element {
             <div className="code-block">
               <pre>
                 <code>
-                  # Recommended for most applications
+                  # Dhenara AI
                   <br />
                   pip install dhenara-ai
                   <br />
                   <br />
-                  # Optional (deprecated): Agent DSL framework
+                  # Agent DSL
                   <br />
                   pip install dhenara-agent
                 </code>

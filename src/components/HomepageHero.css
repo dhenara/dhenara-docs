@@ -104,7 +104,7 @@
 }
 
 .hero-title {
-  font-size: 3rem;
+  font-size: clamp(2rem, 10vw, 3rem);
   line-height: 1.1;
   letter-spacing: -0.03em;
   margin-bottom: 1rem;
@@ -142,14 +142,14 @@
 
 .button--primary {
   background-color: white;
-  color: var(--ifm-color-primary-darkest);
+  color: #694600;
   border: none;
   transition: all 0.3s ease;
 }
 
 .button--primary:hover {
   background-color: white;
-  color: var(--ifm-color-primary-darkest);
+  color: #4b2f02;
   transform: translateY(-2px);
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
 }

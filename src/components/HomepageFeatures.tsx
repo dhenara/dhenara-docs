@@ -262,8 +262,8 @@ export default function HomepageFeatures(): JSX.Element {
           </div>
           <div className="col col--6 product-section">
             <div className="product-header">
-              <h2>Agent DSL (Deprecated)</h2>
-              <p>Archived documentation for the legacy Dhenara Agent DSL (DAD).</p>
+              <h2>Agent DSL</h2>
+              <p>Python framework for defining and running AI agent workflows</p>
             </div>
             <div className="features-grid">
               {dhenaraDadFeatures.map((feature, idx) => (
